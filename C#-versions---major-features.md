@@ -42,4 +42,9 @@
 
 
 ## C#  version 7.0
-Out variable
+* Out variable
+* Tuples and deconstruction
+* Pattern matching
+* Local functions
+* Expanded expression bodied members
+* Ref locals and returns
