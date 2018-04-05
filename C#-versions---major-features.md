@@ -1,5 +1,5 @@
-Welcome to the .net-check-list wiki!
-C# version 2.0
+
+## C# version 2.0
 
 Generics
 Partial Types
@@ -9,7 +9,7 @@ Iterators / Iterator method
 Covariance and Contravariance
 
 
-C# version 3.0
+## C# version 3.0
 
 Auto implemented properties
 Anonymous Types
@@ -19,18 +19,18 @@ Expression Tree
 Extension Method
 
 
-C# version 4.0
+## C# version 4.0
 
 Dynamic binding
 Named and optional argument
 Generic Covariance and Contravariance
 
-C# version 5.0
+## C# version 5.0
 Asynchronous programming : I/O bound/ CPU bound
 Caller info attribute
 
 
-C# version 6.0
+## C# version 6.0
 Static imports
 Exception Filters
 Property Initializers
@@ -41,5 +41,5 @@ Nameof operator
 Dictionary Initializer
 
 
-C#  version 7.0
+## C#  version 7.0
 Out variable
