@@ -30,5 +30,7 @@
 * De-normalization and when to use?
 * sparse column
 
+* ACID properties
+
 
 
