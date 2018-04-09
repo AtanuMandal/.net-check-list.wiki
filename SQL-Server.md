@@ -23,10 +23,10 @@
 ### Locks
 * shared , exclusive, update lock
 * isolation levels
-* * read uncommited
-* * read committed
-* * repeatable read
-* * Serializable
+ * read uncommited
+ * read committed
+ * repeatable read
+ * Serializable
 
 
 ### Misc.
